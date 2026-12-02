@@ -137,6 +137,8 @@ msgid ""
 "There was an error creating a temporary file for saving\n"
 "%1"
 msgstr ""
+"创建保存\n"
+"%1 的临时文件时出错"
 
 #: game.cpp:604
 #, kde-format
@@ -163,6 +165,8 @@ msgid ""
 "There was an error creating a temporary file for loading\n"
 "%1"
 msgstr ""
+"创建临时文件以加载\n"
+"%1 时出错"
 
 #: game.cpp:645
 #, kde-format
