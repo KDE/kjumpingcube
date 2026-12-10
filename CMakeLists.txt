@@ -45,7 +45,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     DocTools
     KIO
     I18n
-    JobWidgets
     XmlGui
     WidgetsAddons
     IconThemes
