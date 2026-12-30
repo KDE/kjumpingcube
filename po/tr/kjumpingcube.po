@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-02-23 00:41+0000\n"
-"PO-Revision-Date: 2026-05-02 19:50+0300\n"
+"PO-Revision-Date: 2026-12-30 00:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -223,7 +223,7 @@ msgstr "Yeni Oyun?"
 #: game.cpp:699
 #, kde-format
 msgid "Abandon Game"
-msgstr "Oyunı Bırak"
+msgstr "Oyunu Bırak"
 
 #: game.cpp:700
 #, kde-format
@@ -234,8 +234,7 @@ msgstr "Oyunu Sürdür"
 #, kde-format
 msgid ""
 "The file's cube box size is outside the range %1 to %2. It will be set to %1."
-msgstr ""
-"Dosya küp kutu boyutu  %1 ile %2 aralığı dışında. %1 olarak ayarlanacak."
+msgstr "Dosya küp kutu boyutu, %1 ile %2 erimi dışında. %1 olarak ayarlanacak."
 
 #: game.cpp:858
 #, kde-format
@@ -245,12 +244,12 @@ msgstr "%1 küpü için girdi satırı eksik."
 #: game.cpp:867
 #, kde-format
 msgid "Owner of cube %1 is outside the range 0 to 2."
-msgstr "%1 küpünün sahibi 0'dan 2'ye aralığı dışında."
+msgstr "%1 küpünün sahibi 0 ile 2 erimi dışında."
 
 #: game.cpp:874
 #, kde-format
 msgid "Value of cube %1 is outside the range 1 to %2."
-msgstr "%1 küpünün değeri 1 ile %2 aralığı dışında."
+msgstr "%1 küpünün değeri, 1 ile %2 erimi dışında."
 
 #: game.cpp:889
 #, kde-format
@@ -277,25 +276,25 @@ msgstr "Taşan zarın canlandırma hızı"
 #: kjumpingcube.kcfg:15
 #, kde-format
 msgid "Animation type None (no pauses)."
-msgstr "Canlandırma türü Hiçbiri (bekleme yok)."
+msgstr "Canlandırma türü: Yok (bekleme yok)."
 
 #. i18n: ectx: label, entry (AnimationDelay), group (Game)
 #: kjumpingcube.kcfg:19
 #, kde-format
 msgid "Animation type Darken and pause."
-msgstr "Canlandırma türü Karart ve beklet."
+msgstr "Canlandırma türü: Karart ve beklet."
 
 #. i18n: ectx: label, entry (AnimationBlink), group (Game)
 #: kjumpingcube.kcfg:23
 #, kde-format
 msgid "Animation type Blink rapidly."
-msgstr "Canlandırma türü aniden Parla."
+msgstr "Canlandırma türü: Hızlıca yanıp sön."
 
 #. i18n: ectx: label, entry (AnimationSpread), group (Game)
 #: kjumpingcube.kcfg:27
 #, kde-format
 msgid "Animation type Scatter dots."
-msgstr "Canlandırma türü Dağılım noktaları."
+msgstr "Canlandırma türü: Noktaları saç."
 
 #. i18n: ectx: label, entry (Color0), group (Game)
 #: kjumpingcube.kcfg:31
@@ -325,7 +324,7 @@ msgstr "Oyun alanının büyüklüğü."
 #: kjumpingcube.kcfg:49
 #, kde-format
 msgid "Whether player 1 is played by the computer."
-msgstr "1. oyuncunun bilgisayar ile oynayıp oynamadığı."
+msgstr "1. oyuncuyu bilgisayarın oynatıp oynatmadığı."
 
 #. i18n: ectx: label, entry (Kepler1), group (Game)
 #: kjumpingcube.kcfg:53
@@ -349,7 +348,7 @@ msgstr "1. bilgisayar oyuncusunun yeteneği."
 #: kjumpingcube.kcfg:72
 #, kde-format
 msgid "Whether player 2 is played by the computer."
-msgstr "1. oyuncunun bilgisayar ile oynayıp oynamadığı."
+msgstr "2. oyuncuyu bilgisayarın oynatıp oynatmadığı."
 
 #. i18n: ectx: label, entry (Kepler2), group (Game)
 #: kjumpingcube.kcfg:76
@@ -379,7 +378,7 @@ msgstr "Her bilgisayar hamlesinden önce bekle."
 #: kjumpingcube.kcfg:99
 #, kde-format
 msgid "Pause before each cascade step."
-msgstr "Her merdiven adımından önce bekle."
+msgstr "Her zincirleme adımdan önce bekle."
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: kjumpingcubeui.rc:9
@@ -441,7 +440,7 @@ msgstr "KDE 4.0 sürümü için grafikler."
 #: settings.ui:28
 #, kde-format
 msgid "Computer Player 1"
-msgstr "Bilgisayar Oyuncusı 1"
+msgstr "Bilgisayar Oyuncusu 1"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ComputerPlayer1)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ComputerPlayer2)
@@ -550,13 +549,13 @@ msgstr "Tarafsız:"
 #: settings.ui:434
 #, kde-format
 msgid "Cascade Move Display"
-msgstr "Basamaklı Hamle Göstergesi"
+msgstr "Zincirleme Hamle Görünümü"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_AnimationNone)
 #: settings.ui:446
 #, kde-format
 msgid "None (no pauses)"
-msgstr "Hiçbiri (bekleme yok)"
+msgstr "Yok (bekleme yok)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_AnimationDelay)
 #: settings.ui:459
@@ -568,19 +567,19 @@ msgstr "Karart ve beklet"
 #: settings.ui:472
 #, kde-format
 msgid "Blink rapidly"
-msgstr "Aniden parla"
+msgstr "Hızlıca yanıp sön"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_AnimationSpread)
 #: settings.ui:485
 #, kde-format
 msgid "Scatter dots"
-msgstr "Dağılım noktaları"
+msgstr "Noktaları saç"
 
 #. i18n: ectx: property (title), widget (QGroupBox, SpeedSlider)
 #: settings.ui:498
 #, kde-format
 msgid "Cascade Move Time"
-msgstr "Basamaklı Hamle Süresi"
+msgstr "Zincirleme Hamle Süresi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: settings.ui:543
@@ -598,4 +597,4 @@ msgstr "Uzun"
 #: settings.ui:581
 #, kde-format
 msgid "Pause before each cascade step"
-msgstr "Her merdiven adımından önce bekle"
+msgstr "Her zincirleme adımdan önce bekle"
